@@ -1,0 +1,5 @@
+python -m venv venv
+pip install fastapi uvicorn
+main.py file
+
+this is external exam project
